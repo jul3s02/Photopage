@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8081:80" # Ändra 80 till den port din app använder internt (t.ex. 3000)
