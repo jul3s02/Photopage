@@ -1,0 +1,27 @@
+export const sites = [
+    {
+        id:0,
+        title:"bild",
+        src:"https://picsum.photos/400/400?random="
+    },
+    {
+        id:1,
+        title:"bild",
+        src:"https://picsum.photos/400/400?random="
+    },
+    {
+        id:2,
+        title:"bild",
+        src:"https://picsum.photos/400/400?random="
+    },
+    {
+        id:3,
+        title:"bild",
+        src:"https://picsum.photos/400/400?random="
+    },
+    {
+        id:4,
+        title:"bild",
+        src:"https://picsum.photos/400/400?random="
+    }
+]

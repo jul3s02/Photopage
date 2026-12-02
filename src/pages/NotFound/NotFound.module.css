@@ -1,0 +1,16 @@
+
+.number {
+    font-size: var(--text-hero);
+    font-family: var(--font-headings)
+}
+
+.text {
+    font-size: var(--text-2xl);
+    font-family: var(--font-headings);
+}
+
+.link {
+    text-decoration: underline;
+    font-size: var(--text-xl);
+    margin-top: 2rem;
+}

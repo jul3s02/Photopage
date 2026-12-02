@@ -1,0 +1,6 @@
+.footer {
+    background-color: var(--bg-dark);
+    width: 100%;
+    min-height: 4rem;
+    color: var(--bg-secondary);
+}

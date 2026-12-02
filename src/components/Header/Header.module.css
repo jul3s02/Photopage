@@ -1,0 +1,20 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    min-width: 100dvw;
+    background-color: var(--bg-dark);
+    color: var(--bg-primary);
+    font-family: var(--font-headings);
+}
+
+.logo {
+    width: fit-content;
+    font-size: var(--text-2xl);
+}
+
+.linkBox {
+    display: flex;
+    gap: 1rem;
+}
