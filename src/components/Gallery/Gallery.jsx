@@ -1,14 +1,14 @@
 import styles from "./Gallery.module.css"
-import { sites } from "../../data/sites"
+import { photos } from "../../data/photos"
+import Photo from "../Photo/Photo"
 
 
-export default function Gallery() {
+
+export default function Gallery({ max = 20 }) {
     return (
         <section className={styles.container}>
-            {sites.map((site)=> (
-                <div key={site.id} className={styles.imgContainer}>
-                    <img src={site.src + site.id} alt={site.title +" " + site.id} />
-                </div>    
+            {photos.slice(0, max).map((photo, i)=> (
+                <Photo key={photo.id} photoData={photo} count={i}/>
             ))}
         </section>
     )

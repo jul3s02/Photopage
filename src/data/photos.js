@@ -1,4 +1,4 @@
-export const sites = [
+export const photos = [
     {
         id:0,
         title:"bild",
@@ -23,5 +23,25 @@ export const sites = [
         id:4,
         title:"bild",
         src:"https://picsum.photos/400/400?random="
-    }
+    },
+    {
+        id:5,
+        title:"bild",
+        src:"https://picsum.photos/400/400?random="
+    },
+    {
+        id:6,
+        title:"bild",
+        src:"https://picsum.photos/400/400?random="
+    },
+    {
+        id:7,
+        title:"bild",
+        src:"https://picsum.photos/400/400?random="
+    },
+    {
+        id:8,
+        title:"bild",
+        src:"https://picsum.photos/400/400?random="
+    },
 ]

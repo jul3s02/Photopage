@@ -7,7 +7,7 @@ function Home() {
   return (
     <>
       <Intro />
-      <Gallery />
+      <Gallery max="4"/>
     </>
   )
 }
